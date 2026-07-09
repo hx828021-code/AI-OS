@@ -1,0 +1,32 @@
+{
+  "events": {
+    "savage":      100,
+    "maniac":       85,
+    "legendary":    75,
+    "triple_kill":  60,
+    "double_kill":  40,
+    "solo_kill":    25,
+    "has_slain":    20,
+    "shut_down":    30,
+    "lord":         35,
+    "turtle":       30,
+    "victory":      50,
+    "defeat":       20
+  },
+
+  "audio": {
+    "energy_high":    30,
+    "energy_mid":     18,
+    "energy_low":      8,
+    "pitch_bonus":    25,
+    "pitch_soft_bonus": 12,
+    "variance_bonus": 25,
+    "zcr_bonus":      20
+  },
+
+  "transcript": {
+    "excitement_words": 0,
+    "funny_words":      0,
+    "rage_words":       0
+  }
+}

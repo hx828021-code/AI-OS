@@ -1,0 +1,12 @@
+{
+  "events": {
+    "savage": 100,
+    "maniac": 80,
+    "triple_kill": 50,
+    "double_kill": 20,
+    "funny_reaction": 40,
+    "rage": 40,
+    "scream": 30,
+    "comeback": 60
+  }
+}

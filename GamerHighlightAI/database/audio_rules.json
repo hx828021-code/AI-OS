@@ -1,0 +1,9 @@
+{
+  "volume_peak": 60,
+  "energy_peak": 50,
+  "highlight_threshold": 70,
+  "pitch_threshold": 1200,
+  "pitch_soft_threshold": 1100,
+  "variance_high": 50.0,
+  "variance_mid": 10.0
+}

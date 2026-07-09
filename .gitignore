@@ -1,0 +1,185 @@
+# ═══════════════════════════════════════════════════════════════
+#  AI-OS — .gitignore
+#  Professional Git Ignore for AI/ML/Gaming/Trading Ecosystem
+# ═══════════════════════════════════════════════════════════════
+
+# ─── Git installation folder ────────────────────────────────────
+Git/
+
+# ─── Python ─────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# ─── Virtual Environments ────────────────────────────────────────
+venv/
+venv312/
+.venv/
+env/
+ENV/
+Python-*/
+
+# ─── Secrets & Credentials ──────────────────────────────────────
+.env
+.env.*
+*.env
+secrets.yaml
+secrets.json
+credentials.json
+api_keys.txt
+*.pem
+*.key
+config.local.yaml
+
+# ─── AI Models & Weights ────────────────────────────────────────
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.h5
+*.pkl
+*.joblib
+models/weights/
+models/checkpoints/
+
+# ─── Media & Large Files ────────────────────────────────────────
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.wmv
+*.flv
+*.webm
+*.wav
+*.mp3
+*.flac
+*.aac
+
+# ─── GamerHighlightAI — Generated/Runtime Dirs ──────────────────
+GamerHighlightAI/audio/
+GamerHighlightAI/highlights/
+GamerHighlightAI/transcripts/
+GamerHighlightAI/videos/
+GamerHighlightAI/vision/test_frames/
+GamerHighlightAI/outputs/
+GamerHighlightAI/output/
+GamerHighlightAI/logs/
+GamerHighlightAI/data/
+GamerHighlightAI/Python-*/
+GamerHighlightAI/venv/
+GamerHighlightAI/venv312/
+
+# ─── GamerHighlightAI — core/ (مكررة، المعتمد في الجذر) ──────────
+GamerHighlightAI/core/audio_analyzer.py
+GamerHighlightAI/core/clip_exporter.py
+GamerHighlightAI/core/config.py
+GamerHighlightAI/core/main.py
+GamerHighlightAI/core/pipeline.py
+GamerHighlightAI/core/scorer.py
+GamerHighlightAI/core/transcript_analyzer.py
+GamerHighlightAI/core/video_processor.py
+GamerHighlightAI/core/vision_scorer.py
+GamerHighlightAI/core/whisper_loader.py
+GamerHighlightAI/core/requirements.txt
+GamerHighlightAI/core/README.md
+
+# ─── GamerHighlightAI — Temporary/Debug Scripts ─────────────────
+GamerHighlightAI/analyze_scores.py
+GamerHighlightAI/analyze_audio_patterns.py
+GamerHighlightAI/check_transcript.py
+GamerHighlightAI/debug_frames.py
+GamerHighlightAI/detector_v2.py
+GamerHighlightAI/detector_final.py
+GamerHighlightAI/vision_test_report.txt
+GamerHighlightAI/*.txt
+GamerHighlightAI/__pycache__/
+
+# ─── GamerHighlightAI — Root-level duplicates of vision/ ─────────
+GamerHighlightAI/detector.py
+GamerHighlightAI/frame_extractor.py
+GamerHighlightAI/run_vision.py
+GamerHighlightAI/prepare_templates.py
+
+# ─── MobileLegendsContentStudio — Generated Dirs ────────────────
+MobileLegendsContentStudio/outputs/
+MobileLegendsContentStudio/cache/
+MobileLegendsContentStudio/content_research/outputs/
+MobileLegendsContentStudio/logs/
+
+# ─── BinanceTradingAI ───────────────────────────────────────────
+BinanceTradingAI/data/
+BinanceTradingAI/logs/
+BinanceTradingAI/outputs/
+BinanceTradingAI/models/
+
+# ─── General Output/Cache ───────────────────────────────────────
+outputs/
+cache/
+logs/
+temp/
+tmp/
+*.tmp
+*.bak
+*.log
+*.cache
+
+# ─── Databases ──────────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+
+# ─── Docker ─────────────────────────────────────────────────────
+docker-compose.override.yml
+docker-compose.local.yml
+
+# ─── Node.js ────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# ─── IDEs ───────────────────────────────────────────────────────
+.vscode/settings.json
+.vscode/launch.json
+.idea/
+*.swp
+*~
+
+# ─── OS ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ─── Reports & Test Artifacts ───────────────────────────────────
+*_report.json
+*_report.txt
+events.json
+
+# ─── FORCE INCLUDE (override ignores above) ─────────────────────
+!GamerHighlightAI/core/__init__.py
+!GamerHighlightAI/database/
+!GamerHighlightAI/database/*.json
+!GamerHighlightAI/vision/templates/
+!GamerHighlightAI/vision/templates/*.jpg
+!MobileLegendsContentStudio/content_research/prompts/
+!MobileLegendsContentStudio/content_research/prompts/*.txt
+GamerHighlightAI/vision/templates/solo_kill.jpg
+GamerHighlightAI/vision/templates/solo_kill.jpg
+GamerHighlightAI/vision/templates/solo_kill_720p.jpg
+GamerHighlightAI/vision/debug_frames.py
+GamerHighlightAI/vision/templates/has_slain_720p.jpg
