@@ -1,11 +1,9 @@
 # ═══════════════════════════════════════════════════════════════
 #  AI-OS — .gitignore
 #  Professional Git Ignore for AI/ML/Gaming/Trading Ecosystem
-# ═══════════════════════════════════════════════════════════════
 
 # ─── Git installation folder ────────────────────────────────────
 Git/
-
 # ─── Python ─────────────────────────────────────────────────────
 __pycache__/
 *.py[cod]
@@ -23,7 +21,6 @@ build/
 htmlcov/
 .coverage
 coverage.xml
-
 # ─── Virtual Environments ────────────────────────────────────────
 venv/
 venv312/
@@ -31,7 +28,6 @@ venv312/
 env/
 ENV/
 Python-*/
-
 # ─── Secrets & Credentials ──────────────────────────────────────
 .env
 .env.*
@@ -43,7 +39,6 @@ api_keys.txt
 *.pem
 *.key
 config.local.yaml
-
 # ─── AI Models & Weights ────────────────────────────────────────
 *.pt
 *.pth
@@ -56,7 +51,6 @@ config.local.yaml
 *.joblib
 models/weights/
 models/checkpoints/
-
 # ─── Media & Large Files ────────────────────────────────────────
 *.mp4
 *.mkv
@@ -69,7 +63,6 @@ models/checkpoints/
 *.mp3
 *.flac
 *.aac
-
 # ─── GamerHighlightAI — Generated/Runtime Dirs ──────────────────
 GamerHighlightAI/audio/
 GamerHighlightAI/highlights/
@@ -83,7 +76,6 @@ GamerHighlightAI/data/
 GamerHighlightAI/Python-*/
 GamerHighlightAI/venv/
 GamerHighlightAI/venv312/
-
 # ─── GamerHighlightAI — core/ (مكررة، المعتمد في الجذر) ──────────
 GamerHighlightAI/core/audio_analyzer.py
 GamerHighlightAI/core/clip_exporter.py
@@ -97,7 +89,6 @@ GamerHighlightAI/core/vision_scorer.py
 GamerHighlightAI/core/whisper_loader.py
 GamerHighlightAI/core/requirements.txt
 GamerHighlightAI/core/README.md
-
 # ─── GamerHighlightAI — Temporary/Debug Scripts ─────────────────
 GamerHighlightAI/analyze_scores.py
 GamerHighlightAI/analyze_audio_patterns.py
@@ -108,25 +99,21 @@ GamerHighlightAI/detector_final.py
 GamerHighlightAI/vision_test_report.txt
 GamerHighlightAI/*.txt
 GamerHighlightAI/__pycache__/
-
 # ─── GamerHighlightAI — Root-level duplicates of vision/ ─────────
 GamerHighlightAI/detector.py
 GamerHighlightAI/frame_extractor.py
 GamerHighlightAI/run_vision.py
 GamerHighlightAI/prepare_templates.py
-
 # ─── MobileLegendsContentStudio — Generated Dirs ────────────────
 MobileLegendsContentStudio/outputs/
 MobileLegendsContentStudio/cache/
 MobileLegendsContentStudio/content_research/outputs/
 MobileLegendsContentStudio/logs/
-
 # ─── BinanceTradingAI ───────────────────────────────────────────
 BinanceTradingAI/data/
 BinanceTradingAI/logs/
 BinanceTradingAI/outputs/
 BinanceTradingAI/models/
-
 # ─── General Output/Cache ───────────────────────────────────────
 outputs/
 cache/
@@ -137,39 +124,32 @@ tmp/
 *.bak
 *.log
 *.cache
-
 # ─── Databases ──────────────────────────────────────────────────
 *.db
 *.sqlite
 *.sqlite3
-
 # ─── Docker ─────────────────────────────────────────────────────
 docker-compose.override.yml
 docker-compose.local.yml
-
 # ─── Node.js ────────────────────────────────────────────────────
 node_modules/
 npm-debug.log*
 package-lock.json
-
 # ─── IDEs ───────────────────────────────────────────────────────
 .vscode/settings.json
 .vscode/launch.json
 .idea/
 *.swp
 *~
-
 # ─── OS ─────────────────────────────────────────────────────────
 .DS_Store
 Thumbs.db
 desktop.ini
 $RECYCLE.BIN/
-
 # ─── Reports & Test Artifacts ───────────────────────────────────
 *_report.json
 *_report.txt
 events.json
-
 # ─── FORCE INCLUDE (override ignores above) ─────────────────────
 !GamerHighlightAI/core/__init__.py
 !GamerHighlightAI/database/
@@ -178,7 +158,6 @@ events.json
 !GamerHighlightAI/vision/templates/*.jpg
 !MobileLegendsContentStudio/content_research/prompts/
 !MobileLegendsContentStudio/content_research/prompts/*.txt
-GamerHighlightAI/vision/templates/solo_kill.jpg
 GamerHighlightAI/vision/templates/solo_kill.jpg
 GamerHighlightAI/vision/templates/solo_kill_720p.jpg
 GamerHighlightAI/vision/debug_frames.py
